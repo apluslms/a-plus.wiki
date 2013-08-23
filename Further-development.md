@@ -1,4 +1,4 @@
-
+Ideas for further development. Some of these require discussion.
 
 ### Submissions page could accept submissions as same as the exercise page (especially on multiple choice questions)
 
