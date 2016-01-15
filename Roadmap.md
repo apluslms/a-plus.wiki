@@ -10,8 +10,9 @@ Administrative improvements
 * Student search and submission history
 * Count learning object views
 * Graphs:
-   * Percentage of students viewed per learning object
-   * Percentage of students passed per learning object
+   * Percentage of students viewed per exercise/module
+   * Percentage of students passed per exercise/module
+   * Histogram of points per exercise/module/course
 
 New features
 
