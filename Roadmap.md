@@ -1,15 +1,16 @@
 General improvements
 
-* Sign in using Google, possibly other, ID providers (*2016/01/22 python-social-auth*)
-   * Different access restriction options for course
-   * Registration for course
-* Translations (Finnish)
+* /Sign in using Google, possibly other, ID providers (*2016/01/22 python-social-auth*)
+   * /Different access restriction options for course
+   * /Registration for course
+* /Translations (Finnish)
 * Try automatic Shibboleth login if known http-referer
 
 Administrative improvements
 
 * Student search and submission history
-* Count learning object views
+* /Count learning object views IMPROVE!
+* Audit log
 * Graphs:
    * Percentage of students viewed per exercise/module
    * Percentage of students passed per exercise/module
