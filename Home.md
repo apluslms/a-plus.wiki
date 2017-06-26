@@ -1,2 +1,2 @@
-([Course Building])
-([Platform Development])
+[[Course Building|Course-Building]]
+[[Platform Development|Platform-Development]]
