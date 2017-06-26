@@ -8,3 +8,9 @@ Docker containers to define assessment execution environment
 
 * [A sample course where exercises employ Docker images](https://github.com/teemulehtinen/scala-exercise-sample)
 * [Docker images that can be used and extended](https://hub.docker.com/u/apluslms/dashboard/)
+
+Testing course material
+-----------------------
+
+* TODO local
+* TODO production (general comments independent from institution)
